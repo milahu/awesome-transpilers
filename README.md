@@ -685,6 +685,15 @@ https://github.com/google/j2cl - 1K stars
 - compiles from: C++, tree-sitter grammars, ANTLR grammars
 - compiles to: JavaScript, lezer-parser grammars
 
+### solscript
+
+- https://github.com/cryptuon/solscript - 1 star
+- written in: Rust
+- compiles from: Solidity (a subset)
+- compiles to: Rust (Anchor programs for Solana); experimental direct LLVM/BPF mode
+- status: pre-1.0, unaudited
+- last commit: 2026
+
 ## Transpiler Frameworks
 
 can be used for all languages
