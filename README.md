@@ -685,6 +685,15 @@ https://github.com/google/j2cl - 1K stars
 - compiles from: C++, tree-sitter grammars, ANTLR grammars
 - compiles to: JavaScript, lezer-parser grammars
 
+### stxscript
+
+- https://github.com/cryptuon/stxscript - 1 star
+- written in: Python
+- compiles from: StxScript (TypeScript-style syntax with static types and decorators)
+- compiles to: Clarity (Stacks smart contracts); covers a subset of Clarity
+- status: experimental; check generated output with `clarinet check`
+- last commit: 2026
+
 ## Transpiler Frameworks
 
 can be used for all languages
