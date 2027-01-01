@@ -487,6 +487,15 @@
 - no transpiler
 - use cases: write native Python modules in Rust, embed Python in a Rust binary
 
+### pyScratch
+
+- https://github.com/Figarist/pyScratch - 2 stars
+- https://sivochka.com/pyScratch/en/ - runs in the browser
+- written in: JavaScript
+- compiles from: Python-like DSL, Scratch 3.0 (sb3)
+- compiles to: Scratch 3.0 (sb3), Python-like DSL
+- last commit: 2026
+
 ### ts2nim
 
 - https://github.com/bung87/ts2nim - 50 stars
